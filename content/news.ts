@@ -1,0 +1,194 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+// Texts for the «Yangiliklar» news section and the crypto rates page, kept
+// apart from the main dictionaries. The news articles themselves live in
+// content/news/*.json and are written daily by scripts/news/generate.mts.
+
+const uz = {
+  nav: "Yangiliklar",
+  kicker: "Kripto yangiliklar",
+  title: "Kripto, blokcheyn va web3 yangiliklari",
+  lead: "Har kuni O'zbekiston va Markaziy Osiyodagi eng muhim kripto yangiliklar. Qisqa, tushunarli va o'zbekistonlik ko'zi bilan: bu biz uchun nima degani.",
+  metaTitle: "Kripto yangiliklar bugun — bitcoin, blokcheyn, web3",
+  metaDescription:
+    "Bugungi eng muhim kripto yangiliklar o'zbek tilida: bitcoin, ethereum, blokcheyn va web3. Har bir yangilikda — O'zbekiston uchun bu nima degani.",
+  take: "O'zbekiston uchun bu nima degani?",
+  sources: "Manbalar",
+  readMore: "O'qish",
+  all: "Barcha yangiliklar",
+  back: "Barcha yangiliklar",
+  latest: "So'nggi yangiliklar",
+  empty: "Yangiliklar tez orada paydo bo'ladi.",
+  disclaimer: "Yangiliklar ma'lumot uchun berilgan va investitsiya tavsiyasi emas. Kriptovalyuta bilan faqat O'zbekistonda litsenziyaga ega provayderlar orqali ishlang.",
+  telegram: "Yangiliklarni Telegramda kuzatish",
+  channelTitle: "Kurs va yangiliklar har kuni Telegramda",
+  channelText: "USDT kursi, eng muhim kripto yangiliklar va ularning O'zbekiston uchun ma'nosi. Kuniga bir necha post, spamsiz.",
+  channelButton: "Kanalga obuna bo'lish",
+  guidesTitle: "Foydali qo'llanmalar",
+  pricesNav: "Kurs",
+  share: "Ulashish:",
+  shareTelegram: "Telegram",
+  shareStories: "Instagram Stories",
+  shareCopy: "Havolani nusxalash",
+  shareCopied: "Havola nusxalandi",
+  storyKicker: "Yangiliklar",
+  storyCta: "To'liq maqola saytda:",
+};
+
+const ru: typeof uz = {
+  nav: "Новости",
+  kicker: "Крипто-новости",
+  title: "Новости крипты, блокчейна и web3",
+  lead: "Каждый день главные крипто-новости Узбекистана и Центральной Азии. Коротко, понятно и глазами узбекистанца: что это значит для нас.",
+  metaTitle: "Крипто-новости сегодня — биткоин, блокчейн, web3",
+  metaDescription:
+    "Главные крипто-новости дня: биткоин, эфир, блокчейн и web3. В каждой новости — что это значит для Узбекистана.",
+  take: "Что это значит для Узбекистана?",
+  sources: "Источники",
+  readMore: "Читать",
+  all: "Все новости",
+  back: "Все новости",
+  latest: "Свежие новости",
+  empty: "Новости скоро появятся.",
+  disclaimer: "Новости носят информационный характер и не являются инвестиционной рекомендацией. Работайте с криптовалютой только через провайдеров, лицензированных в Узбекистане.",
+  telegram: "Следить за новостями в Telegram",
+  channelTitle: "Курс и новости каждый день в Telegram",
+  channelText: "Курс USDT, главные крипто-новости и что они значат для Узбекистана. Несколько постов в день, без спама.",
+  channelButton: "Подписаться на канал",
+  guidesTitle: "Полезные гайды",
+  pricesNav: "Курс",
+  share: "Поделиться:",
+  shareTelegram: "Telegram",
+  shareStories: "Instagram Stories",
+  shareCopy: "Копировать ссылку",
+  shareCopied: "Ссылка скопирована",
+  storyKicker: "Новости",
+  storyCta: "Полная статья на сайте:",
+};
+
+const en: typeof uz = {
+  nav: "News",
+  kicker: "Crypto news",
+  title: "Crypto, blockchain and web3 news",
+  lead: "Every day, the top crypto stories from Uzbekistan and Central Asia. Short, clear and seen from Uzbekistan: what it means for us.",
+  metaTitle: "Crypto news today — bitcoin, blockchain, web3",
+  metaDescription:
+    "Today's top crypto news: bitcoin, ether, blockchain and web3. Every story explains what it means for Uzbekistan.",
+  take: "What it means for Uzbekistan",
+  sources: "Sources",
+  readMore: "Read",
+  all: "All news",
+  back: "All news",
+  latest: "Latest news",
+  empty: "News is coming soon.",
+  disclaimer: "News is for information only and is not investment advice. Use only crypto providers licensed in Uzbekistan.",
+  telegram: "Follow the news on Telegram",
+  channelTitle: "Rates and news every day on Telegram",
+  channelText: "The USDT rate, the key crypto news and what they mean for Uzbekistan. A few posts a day, no spam.",
+  channelButton: "Join the channel",
+  guidesTitle: "Useful guides",
+  pricesNav: "Rates",
+  share: "Share:",
+  shareTelegram: "Telegram",
+  shareStories: "Instagram Stories",
+  shareCopy: "Copy link",
+  shareCopied: "Link copied",
+  storyKicker: "News",
+  storyCta: "Read the full article at:",
+};
+
+export const newsText = { uz, ru, en };
+
+const pricesUz = {
+  kicker: "Kripto kurslari",
+  title: "Kripto narxi so'mda",
+  lead: "Bitcoin, Ethereum, USDT va boshqa mashhur kriptovalyutalarning bugungi narxi so'mda va dollarda. Narxlar har soatda yangilanadi.",
+  metaTitle: "Bitcoin narxi so'mda bugun — kripto kurslari",
+  metaDescription:
+    "Bitcoin, Ethereum, USDT, TON va boshqa kriptovalyutalarning bugungi narxi so'mda. 1 bitcoin necha so'm, kalkulyator va Markaziy bank dollar kursi.",
+  coin: "Kriptovalyuta",
+  priceUzs: "Narx, so'm",
+  priceUsd: "Narx, $",
+  change: "24 soat",
+  updated: "Yangilangan",
+  usdRate: "Markaziy bank kursi: 1 $ =",
+  calc: "Kalkulyator",
+  currency: "so'm",
+  amount: "Miqdor",
+  result: "Natija",
+  faqTitle: "Ko'p beriladigan savollar",
+  faq: (btc: string, usdt: string) => [
+    { q: "1 bitcoin necha so'm?", a: `Hozir 1 BTC taxminan ${btc} so'm turadi. Narx dollar narxi va Markaziy bank kursidan hisoblanadi.` },
+    { q: "1 USDT necha so'm?", a: `1 USDT taxminan ${usdt} so'm. Birjalar va P2P'da narx biroz farq qilishi mumkin.` },
+    {
+      q: "O'zbekistonda kriptovalyutani qayerda sotib olish mumkin?",
+      a: "Faqat Perspektiv loyihalar milliy agentligi (NAPP) litsenziyasiga ega kripto-birjalar va do'konlar orqali. Litsenziyasiz platformalar orqali ishlash qonunga zid va xavfli.",
+    },
+  ],
+  source: "Manba: CoinGecko (dollar narxi) va O'zbekiston Markaziy banki (dollar kursi). Ma'lumot uchun, investitsiya tavsiyasi emas.",
+  newsLink: "Bugungi kripto yangiliklar",
+  allPrices: "Barcha kurslar va kalkulyator",
+};
+
+const pricesRu: typeof pricesUz = {
+  kicker: "Курс криптовалют",
+  title: "Курс крипты в сумах",
+  lead: "Сегодняшняя цена биткоина, эфира, USDT и других популярных криптовалют в сумах и долларах. Цены обновляются каждый час.",
+  metaTitle: "Курс биткоина в сумах сегодня — курсы криптовалют",
+  metaDescription:
+    "Курс биткоина, эфира, USDT, TON и других криптовалют в сумах на сегодня. Сколько стоит 1 биткоин в сумах, калькулятор и курс доллара ЦБ Узбекистана.",
+  coin: "Криптовалюта",
+  priceUzs: "Цена, сум",
+  priceUsd: "Цена, $",
+  change: "24 часа",
+  updated: "Обновлено",
+  usdRate: "Курс ЦБ: 1 $ =",
+  calc: "Калькулятор",
+  currency: "сум",
+  amount: "Количество",
+  result: "Итого",
+  faqTitle: "Частые вопросы",
+  faq: (btc: string, usdt: string) => [
+    { q: "Сколько стоит 1 биткоин в сумах?", a: `Сейчас 1 BTC стоит примерно ${btc} сум. Цена считается по долларовой цене и курсу ЦБ Узбекистана.` },
+    { q: "Сколько стоит 1 USDT в сумах?", a: `1 USDT примерно ${usdt} сум. На биржах и в P2P цена может немного отличаться.` },
+    {
+      q: "Где купить криптовалюту в Узбекистане?",
+      a: "Только через криптобиржи и магазины с лицензией Национального агентства перспективных проектов (НАПП). Работать через нелицензированные платформы незаконно и рискованно.",
+    },
+  ],
+  source: "Источник: CoinGecko (цена в долларах) и ЦБ Узбекистана (курс доллара). Для информации, не инвестиционная рекомендация.",
+  newsLink: "Крипто-новости сегодня",
+  allPrices: "Все курсы и калькулятор",
+};
+
+const pricesEn: typeof pricesUz = {
+  kicker: "Crypto rates",
+  title: "Crypto prices in Uzbek som",
+  lead: "Today's price of Bitcoin, Ether, USDT and other popular cryptocurrencies in som and dollars. Prices refresh every hour.",
+  metaTitle: "Bitcoin price in UZS today — crypto rates",
+  metaDescription:
+    "Today's Bitcoin, Ether, USDT, TON and other crypto prices in Uzbek som. How much is 1 bitcoin in UZS, a converter and the Central Bank dollar rate.",
+  coin: "Coin",
+  priceUzs: "Price, UZS",
+  priceUsd: "Price, $",
+  change: "24h",
+  updated: "Updated",
+  usdRate: "Central Bank rate: $1 =",
+  calc: "Converter",
+  currency: "UZS",
+  amount: "Amount",
+  result: "Total",
+  faqTitle: "FAQ",
+  faq: (btc: string, usdt: string) => [
+    { q: "How much is 1 bitcoin in Uzbek som?", a: `Right now 1 BTC is about ${btc} UZS, based on the dollar price and the Central Bank of Uzbekistan rate.` },
+    { q: "How much is 1 USDT in som?", a: `1 USDT is about ${usdt} UZS. Exchange and P2P prices can differ slightly.` },
+    {
+      q: "Where can I buy crypto in Uzbekistan?",
+      a: "Only through exchanges and shops licensed by the National Agency of Perspective Projects (NAPP). Using unlicensed platforms is illegal and risky.",
+    },
+  ],
+  source: "Source: CoinGecko (dollar price) and the Central Bank of Uzbekistan (dollar rate). For information only, not investment advice.",
+  newsLink: "Today's crypto news",
+  allPrices: "All rates and calculator",
+};
+
+export const pricesText = { uz: pricesUz, ru: pricesRu, en: pricesEn };

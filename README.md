@@ -1,0 +1,175 @@
+> 📊 **free trading signals — daily picks** · [daily picks](https://194-242-56-10.sslip.io/m/gh)
+
+# Crypto Osh
+
+The website for Crypto Osh, the community and association of crypto enthusiasts in Uzbekistan.
+Three languages: Uzbek (`/uz`, primary), Russian (`/ru`), English (`/en`). The bare domain `cryptoosh.uz` opens in Uzbek; it opens in Russian only if the browser's first language is Russian or the user has chosen RU (the choice is remembered for a year, `proxy.ts`).
+
+Pages: Home, News (`/news`, daily crypto news from Uzbekistan, sometimes from Central Asia), Rates (`/kurs`, crypto rates in soum), About (history, founder, mission), For Business (brand-building event: 29 million UZS for up to 50 guests), Community (`/community`, a sales page for a paid Telegram group with experts at 12 000 UZS/month; it is linked from a yellow band above the header and a block at the bottom of every page), Video (a library of memories).
+
+## Stack
+
+- Next.js 16 (App Router), React 19, TypeScript. All pages are statically prerendered.
+- No CSS frameworks or third-party scripts: minimal dependencies, no trackers.
+- Photos in `public/photos` are compressed to WebP, EXIF/GPS is removed, and the license plate is cropped out.
+
+## Local
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build && npm start
+```
+
+## Where to edit
+
+| What | File |
+| --- | --- |
+| Texts RU / UZ / EN | `content/ru.ts`, `content/uz.ts`, `content/en.ts` |
+| News: the articles themselves | `content/articles/*.json` (one news item = one file, can be edited by hand) |
+| News and rates: page copy | `content/news.ts` |
+| Paid group: the Community page | `content/community-page.ts` (the band and bottom block — `content/community.ts`) |
+| Tone of voice for news | `scripts/news/tone.md` |
+| Title/description chosen by the SEO agent | `content/seo/overrides.json` (delete an entry = restore the original text) |
+| Guides (tag `qollanma`): frequently asked questions | the `faq` field in the article file; paragraphs in the form “Question? Answer.” also go into the FAQPage markup |
+| `/llms.txt` and `/llms-full.txt` for ChatGPT and other AIs | generated automatically at deploy time from guides, news, and the USDT rate: `lib/llms.ts` |
+| Coins on the rates page | `lib/prices-live.ts` → `coins` |
+| Videos (YouTube IDs and captions) | `lib/site.ts` → `videos` |
+| Photos | `public/photos`, paths in `lib/site.ts` → `photos` |
+| Contacts, domain | environment variables (see below) |
+| Colors and style | `app/globals.css` (`:root`) |
+| Security headers, CSP | `next.config.ts` |
+
+## Environment variables (Vercel → Settings → Environment Variables)
+
+| Variable | Example |
+| --- | --- |
+| `NEXT_PUBLIC_SITE_URL` | `https://www.cryptoosh.uz` (default). Must match the primary domain in Vercel: currently `cryptoosh.uz` redirects to `www`, so canonical, sitemap, and hreflang point to `www` |
+| `NEXT_PUBLIC_TELEGRAM_URL` | `https://t.me/Soultanov` (default) |
+| `NEXT_PUBLIC_COMMUNITY_URL` | `https://t.me/tapsuzbot/app?startapp=0a86a435` (default): paid subscription to the community group via taps.uz (12 000 UZS/month), the “Community” block on every page, and the “Join” buttons |
+| `NEXT_PUBLIC_TELEGRAM_CHANNEL_URL` | `https://t.me/soulweb` (default): free news channel |
+| `NEXT_PUBLIC_INSTAGRAM_URL` | `https://www.instagram.com/uzsoul/` (default) |
+| `NEXT_PUBLIC_PHONE` | `+998901234567` |
+| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | code from Google Search Console (only the code itself from `content="…"`) |
+| `NEXT_PUBLIC_YANDEX_VERIFICATION` | code from Yandex Webmaster (only the code itself from `content="…"`) |
+| `NEXT_PUBLIC_GA_ID` | `G-4RPNR7LZ6P` (по умолчанию): идентификатор Google Analytics 4. `off` выключает статистику |
+
+Значения по умолчанию уже прописаны в `lib/site.ts`, переменные нужны только чтобы их поменять. Пустой телефон скрывает кнопку звонка. Секретов в репозитории нет и быть не должно: токен бота хранится только в переменных Vercel.
+
+## Новости каждый день (Yangiliklar)
+
+Каждое утро около 07:00 по Ташкенту (GitHub иногда запускает с опозданием) GitHub Actions (`.github/workflows/daily-news.yml`) запускает `scripts/news/generate.mts`:
+
+Редполитика с ноября 2026: мировые новости не пишем, их не читают. Только Узбекистан, иногда соседи (Казахстан, Кыргызстан, Таджикистан, Туркменистан).
+
+1. Читает RSS узбекских сайтов (Kun.uz, Gazeta.uz, Daryo, Spot.uz и др.) и центральноазиатских (Times of Central Asia, Tengrinews, Kursiv, 24.kg, Kaktus, Asia-Plus), из них берутся только новости про крипту, за последние 36 часов. Зарубежные крипто-СМИ (CoinDesk, Cointelegraph и др.) тоже читаются, но из них берётся только то, где упомянут Узбекистан или Центральная Азия.
+2. Группирует одну и ту же историю из разных изданий. Чем больше изданий о ней написали, тем она популярнее: просмотры СМИ не публикуют, поэтому охват — наша мера популярности.
+3. Claude выбирает до 3 настоящих историй, сначала Узбекистан. В тихий день пишет меньше или ничего, без «заполнителей» из мировых новостей. Пишет их на узбекском, русском и английском по `scripts/news/tone.md`, с блоком «Что это значит для Узбекистана».
+4. Новости коммитятся в `main`, Vercel сам пересобирает сайт, затем `scripts/news/telegram.mts` публикует их в Telegram-канал со ссылкой на сайт.
+
+Настройка (один раз): GitHub → репозиторий → **Settings → Secrets and variables → Actions → New repository secret**:
+
+| Секрет | Что это |
+| --- | --- |
+| `ANTHROPIC_API_KEY` | ключ API с console.anthropic.com (обязательно). Примерно 0,5 $ в день |
+| `TELEGRAM_BOT_TOKEN` | токен бота (можно того же, что для группы). Бот должен быть админом канала с правом публикации |
+| `TELEGRAM_NEWS_CHAT_ID` | канал для новостей, например `@cryptoosh` |
+
+Без Telegram-секретов новости всё равно выходят на сайте. Запустить вручную: **Actions → Daily news → Run workflow**. Не понравилась новость: удалить или поправить её файл в `content/articles`. Чтобы стиль был точно твой, допиши 3–5 своих постов в конец `scripts/news/tone.md`.
+
+## SEO-агент каждый день
+
+Каждое утро `.github/workflows/seo-agent.yml` смотрит Search Console, Google Analytics, сам сайт и подсказки Google/Яндекса, с помощью Claude находит, что улучшить (смотрит и на тех, кто в топе по нашим запросам), и сам публикует правки в `main`: новые title/description (`content/seo/overrides.json`) и новый гайд на трёх языках, отчёт за день в `content/seo/reports/`. Яндекс и Bing сразу получают пинг IndexNow. Подробно и настройка доступа к Google: `scripts/seo/README.md`.
+
+## Курс крипты в сумах
+
+`/kurs`: цена в долларах с CoinGecko × курс доллара ЦБ Узбекистана, страница пересобирается раз в 10 минут. Если CoinGecko начнёт ограничивать запросы, бесплатный демо-ключ кладётся в `COINGECKO_API_KEY` на Vercel.
+
+## Курс USDT/UZS на главной
+
+Таблица в самом верху главной (и на `/kurs`): покупка и продажа USDT в сумах у Binance, Voluto, Asterium, tcrypto, Walt и Unexpay, Asterium как партнёр стоит первой строкой в рамке. Два раза в день, в 08:00 и 18:00 по Ташкенту, `.github/workflows/daily-rates.yml` запускает `scripts/rates/update.mts`: он берёт курсы из API сервисов, пишет `content/usdt-rates.json` и коммитит в `main`. Утренний запуск ещё публикует таблицу в Telegram-канал (те же секреты, что для новостей).
+
+Курсы не выдумываются: если источник не ответил или прислал число далеко от курса ЦБ, у сервиса остаётся прошлое значение, а на сайте вместо цифры кнопка «Проверить на сайте» со ссылкой на сервис. Через сутки без подтверждения цифра пропадает. Ссылки и рефки сервисов: `content/usdt-providers.json`. Запустить вручную: **Actions → Daily USDT rates → Run workflow**.
+
+| Сервис | Источник |
+|---|---|
+| Voluto | `voluto.uz/api/rate-setting` (курс ЦБ + их спреды, как на сайте) |
+| tcrypto | `api.tcrypto.uz/api/v1/info/calc` (котировка на 100 USDT) |
+| Unexpay | `api.unexpay.uz/public/make-calc` (сейчас отдаёт заглушку 10 000, поэтому «проверить на сайте») |
+| Asterium | `shop-rates.asterium.dev` (курсы офиса, Basic auth из секретов `ASTERIUM_API_USER` и `ASTERIUM_API_PASS`): покупка UZS→USDT, продажа USDT→UZS и комиссия за $ наличными (наценка USD→USDT) по самому маленькому порогу суммы. Без секретов с сайта берётся только комиссия |
+| Binance (CoinPay), Walt | публичного API курса нет: «проверить на сайте» со ссылкой на сервис |
+
+**Офлайн-магазины.** Столбец «Офлайн-магазин» показывает офисы в Ташкенте (адрес со ссылкой на карту и часы работы): сейчас Voluto и Asterium. Адреса и часы лежат в `content/usdt-providers.json` в поле `offline`. Внизу главной и `/kurs` стоит дисклеймер (`UsdtDisclaimer`).
+
+**Binance, Walt, Unexpay, Asterium вручную.** У них нет открытого курса: Binance UZ закрыт для запросов не из Узбекистана, у Walt курс только внутри мини-приложения Telegram, Unexpay отдаёт заглушку. Asterium вносится руками, только если их API не ответил. Поэтому их курс вносится руками: посмотреть в приложении → **Actions → USDT rates: enter by hand → Run workflow** (работает и из приложения GitHub на телефоне) → вписать `покупка/продажа`, например `12150/11980`, пустое поле = не трогать. Скрипт `scripts/rates/manual.mts` сверяет числа с курсом ЦБ, сохраняет их и, если стоит галочка, публикует таблицу в канал. Ручной курс держится до конца дня по Ташкенту, на следующий день снова «Проверить на сайте».
+
+## Комьюнити: только платная подписка
+
+В группу комьюнити вступают только по подписке через taps.uz (12 000 сум в месяц): `https://t.me/tapsuzbot/app?startapp=0a86a435`. Бесплатных пригласительных ссылок на сайте нет. Блок «Комьюнити» (`components/CommunityCta.tsx`, тексты в `content/community.ts`) стоит внизу каждой страницы на всех трёх языках, кнопки «Вступить в комьюнити» есть ещё в блоке контактов и в футере. Бесплатный канал @soulweb с новостями и курсом остаётся отдельным блоком (`ChannelCta`).
+
+Бот сайта (`app/api/telegram/route.ts`) больше никого не принимает в группу: он не одобряет заявки, а на любое сообщение в личку отвечает ссылкой на подписку. Если наш бот всё ещё админ в группе, его можно убрать оттуда, `TELEGRAM_GROUP_ID` на Vercel больше не нужен. После деплоя один раз открыть `https://cryptoosh.uz/api/telegram?setup=<TELEGRAM_WEBHOOK_SECRET>`, чтобы бот перестал получать заявки.
+
+## Поиск: Google и Яндекс
+
+Сайт уже отдаёт `sitemap.xml`, `robots.txt`, hreflang для трёх языков, а страница «Бизнесу» — разметку schema.org (услуга с ценой 29 000 000 UZS и FAQ). Чтобы сайт начал появляться в поиске:
+
+1. **Google Search Console** (search.google.com/search-console) → добавить ресурс `https://cryptoosh.uz` → способ «HTML-тег» → скопировать код в `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` на Vercel → Redeploy → «Подтвердить». Затем «Файлы Sitemap» → `https://cryptoosh.uz/sitemap.xml`.
+2. **Яндекс Вебмастер** (webmaster.yandex.ru) → добавить сайт → «Мета-тег» → код в `NEXT_PUBLIC_YANDEX_VERIFICATION` → Redeploy → «Проверить». Затем «Индексирование → Файлы Sitemap» → тот же адрес, и «Переобход страниц» → `https://cryptoosh.uz/ru/business`.
+3. В Вебмастере указать регион сайта: Узбекистан.
+
+## Статистика: Google Analytics 4
+
+1. analytics.google.com → «Начать измерение» → аккаунт `Crypto Osh` → ресурс `cryptoosh.uz`, часовой пояс Ташкент, валюта UZS → поток «Веб» → адрес `https://cryptoosh.uz`.
+2. Идентификатор `G-4RPNR7LZ6P` уже прописан в `lib/site.ts`. Другой ресурс: его `G-…` в `NEXT_PUBLIC_GA_ID` на Vercel → Redeploy.
+3. В GA: «Администратор → Специальные определения» → создать параметры событий `method`, `partner`, `channel`, `link_text`, `link_url`, `link_domain`, чтобы они были видны в отчётах.
+
+Что считается само: визиты, источники, страны и города, устройства, страницы. Сверх этого сайт шлёт события кликов:
+
+| Событие | Когда | Параметры |
+| --- | --- | --- |
+| `share` | кнопки «Поделиться» | `method`: telegram, whatsapp, x, facebook, instagram, copy |
+| `partner_click` | обменники в таблице USDT | `partner`: домен обменника |
+| `contact_click` | Telegram, комьюнити (`telegram_community`), Instagram, звонок | `channel`, `link_text` |
+| `cta_click` | кнопки-ссылки внутри сайта | `link_url`, `link_text` |
+| `map_click` | адрес офиса на Яндекс Картах | `link_text` |
+| `outbound_click` | любая другая внешняя ссылка | `link_domain`, `link_text` |
+
+У всех событий есть `page_path`: на какой странице нажали.
+
+**Кого не считаем.** Безголовые браузеры и автоматизация (Playwright, Puppeteer, Lighthouse, наши проверки со скриншотами), боты с «bot/crawl/spider» в User-Agent. Чтобы не считать свои визиты, откройте на своём телефоне и компьютере любую страницу с `?notrack=1`, например `https://www.cryptoosh.uz/uz?notrack=1`. Браузер это запомнит, а `?notrack=0` снова включит учёт. Работает через штатный флаг GA `ga-disable-<id>` (`components/Analytics.tsx`).
+
+Переменные `NEXT_PUBLIC_*` вшиваются при сборке, поэтому после их изменения нужен новый деплой.
+
+## Деплой на Vercel
+
+1. vercel.com → **Add New → Project** → импортировать репозиторий `soultano/crypto-osh`.
+2. Framework определится сам (Next.js). Переменные окружения можно не добавлять → **Deploy**.
+3. **Settings → Domains** → добавить `cryptoosh.uz` и `www.cryptoosh.uz` (www настроить как редирект на `cryptoosh.uz`).
+
+## DNS у регистратора (billur.com)
+
+billur.com → домен `cryptoosh.uz` → управление DNS. Удалить старые A/CNAME для `@` и `www` (если есть парковка регистратора) и добавить:
+
+| Тип | Имя | Значение |
+| --- | --- | --- |
+| A | `@` | `76.76.21.21` |
+| CNAME | `www` | `cname.vercel-dns.com` |
+
+Vercel может показать в Settings → Domains свои значения для конкретного проекта: если они отличаются, используйте их. SSL-сертификат Vercel выпустит автоматически после того, как DNS обновится.
+
+## Безопасность
+
+- Строгий CSP, HSTS, `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`, COOP — в `next.config.ts`.
+- YouTube подгружается только по клику и с домена `youtube-nocookie.com`; iframe в sandbox.
+- Нет форм и сбора персональных данных, нет сторонней аналитики.
+- `npm audit` перед каждым обновлением зависимостей.
+
+© Crypto Osh. Основатель: открытое сообщество и ассоциация криптоэнтузиастов Узбекистана в лице Тахира Султанова.
+
+
+---
+
+### 📡 Signals & updates
+
+- **free trading signals — daily picks** → https://194-242-56-10.sslip.io/m/gh
+- Daily picks, fresh setups. [Open →](https://194-242-56-10.sslip.io/m/gh)

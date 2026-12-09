@@ -1,0 +1,127 @@
+[
+  {
+    "id": "binance",
+    "name": "Binance",
+    "note": "CoinPay",
+    "url": "https://www.binanceuz.co/referral/earn-together/refer2earn-usdc/claim?hl=ru&ref=GRO_28502_T4GZ2&utm_source=referral_entrance",
+    "mark": "B",
+    "bg": "#1e2026",
+    "fg": "#f0b90b"
+  },
+  {
+    "id": "voluto",
+    "name": "Voluto",
+    "url": "https://voluto.uz/ru",
+    "mark": "V",
+    "bg": "#111111",
+    "fg": "#ffffff",
+    "offline": [
+      {
+        "ru": "ул. Лабзак, 2А",
+        "uz": "Labzak ko'chasi, 2A",
+        "en": "2A Labzak St",
+        "map": "Ташкент, улица Лабзак, 2А",
+        "hours": {
+          "ru": "ежедневно 12:00–23:30",
+          "uz": "har kuni 12:00–23:30",
+          "en": "daily 12:00–23:30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "asterium",
+    "name": "Asterium",
+    "partner": true,
+    "url": "https://asterium.uz",
+    "mark": "A",
+    "logo": "/logos/asterium.png",
+    "bg": "#ffffff",
+    "fg": "#0d0e14",
+    "offline": [
+      {
+        "ru": "ул. Саида Барака, 12А",
+        "uz": "Said Baraka ko'chasi, 12A",
+        "en": "12A Said Baraka St",
+        "map": "Ташкент, улица Саида Барака, 12А",
+        "hours": {
+          "ru": "пн–пт 09–18, сб 10–18, вс 10–20",
+          "uz": "du–ju 09–18, sh 10–18, ya 10–20",
+          "en": "Mon–Fri 9–18, Sat 10–18, Sun 10–20"
+        }
+      },
+      {
+        "ru": "ул. Заргар, 3",
+        "uz": "Zargar ko'chasi, 3",
+        "en": "3 Zargar St",
+        "map": "Ташкент, улица Заргар, 3",
+        "hours": {
+          "ru": "пн–сб 10–23, вс 10–19",
+          "uz": "du–sh 10–23, ya 10–19",
+          "en": "Mon–Sat 10–23, Sun 10–19"
+        }
+      }
+    ],
+    "fee": 0.7,
+    "feeMax": 0.8
+  },
+  {
+    "id": "tcrypto",
+    "name": "tcrypto",
+    "url": "https://tcrypto.uz/ref?ref_code=BXTO3QLJN8PMXI4YNXMPLVAW4BWHJ8JV",
+    "mark": "T",
+    "bg": "#1e7bf2",
+    "fg": "#ffffff"
+  },
+  {
+    "id": "walt",
+    "name": "Walt",
+    "note": "ex. Wallet",
+    "url": "https://telegram.me/walt/start?startapp=ref-7-T1sPnYul5RY",
+    "mark": "W",
+    "bg": "#2a8bf2",
+    "fg": "#ffffff"
+  },
+  {
+    "id": "unexpay",
+    "name": "Unexpay",
+    "url": "https://unexpay.uz/",
+    "mark": "U",
+    "bg": "#d8262f",
+    "fg": "#ffffff",
+    "offline": [
+      {
+        "ru": "7-й проезд Абдуллы Каххара, 3",
+        "uz": "7-Abdulla Qahhor dovoni, 3-uy",
+        "en": "3, 7th Abdulla Qahhor Lane",
+        "map": "Ташкент, 7-й проезд Абдуллы Каххара, 3"
+      }
+    ]
+  },
+  {
+    "id": "citypay",
+    "name": "CityPay",
+    "note": "Paynet",
+    "url": "https://citypay.uz/ru",
+    "mark": "C",
+    "bg": "#0b8f6a",
+    "fg": "#ffffff"
+  },
+  {
+    "id": "naqdex",
+    "name": "NAQD-EX",
+    "url": "https://naqdex.uz",
+    "mark": "N",
+    "bg": "#16213e",
+    "fg": "#ffffff"
+  },
+  {
+    "id": "monetex",
+    "name": "Monetex",
+    "note": "@MONETEXbot",
+    "url": "https://t.me/MONETEXbot",
+    "mark": "M",
+    "bg": "#6d28d9",
+    "fg": "#ffffff"
+  }
+]

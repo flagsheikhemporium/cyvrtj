@@ -1,0 +1,24 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Site-Name: Crypto Osh
+Site-Description: Community and association of cryptocurrency enthusiasts, Web3 developers, and traders in Uzbekistan.
+Contact: https://t.me/Soultanov
+Sitemap: https://www.cryptoosh.uz/sitemap.xml
+LLMs-Txt: https://www.cryptoosh.uz/llms.txt

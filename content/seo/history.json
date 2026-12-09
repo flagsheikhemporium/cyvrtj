@@ -1,0 +1,542 @@
+[
+  {
+    "date": "2026-12-07",
+    "changes": [
+      "override uz: (title kept)",
+      "override ru: (title kept)",
+      "override en: (title kept)",
+      "override ru/community: Блокчейн-эксперты в Telegram, 12 000 сум в месяц",
+      "override uz/community: Blokcheyn ekspertlari Telegramda, 12 000 so'm/oy",
+      "override en/community: Blockchain experts on Telegram, 12,000 UZS/month",
+      "new guide 2026-12-07-kriptovalyuta-ozbekistonda-qonuniymi for \"kriptovalyuta o'zbekistonda qonuniymi / криптовалюта в узбекистане законна ли\""
+    ],
+    "articles": [
+      "2026-12-07-kriptovalyuta-ozbekistonda-qonuniymi"
+    ],
+    "totals": {
+      "clicks": 0,
+      "impressions": 0
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [
+      "override ru/about: (title kept)",
+      "override uz/about: (title kept)",
+      "override en/about: (title kept)",
+      "override uz/people: (title kept)",
+      "override ru/videos: Видео встреч и подкасты",
+      "override uz/videos: Uchrashuvlar videosi va podkastlar",
+      "new guide 2026-12-08-kripto-birja-ozbekiston-litsenziya for \"kripto birja o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-08-kripto-birja-ozbekiston-litsenziya"
+    ],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    },
+    "pages": {
+      "ru/about": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 2
+      },
+      "uz/about": {
+        "clicks": 0,
+        "impressions": 5,
+        "position": 4.2
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [
+      "override en/videos: Meetup Videos and Podcasts",
+      "override uz/kurs: Bitcoin va USDT narxi so'mda bugun"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "changes": [
+      "override uz/news/2026-12-08-usdt-qanday-sotiladi-kartaga: USDT-ni so'm kartasiga yechish va sotish: 2026 qoidalari",
+      "override ru/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance перевела биткоины на $15 млрд на новые адреса",
+      "override uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance $15 mlrdlik bitcoinlarni yangi manzillarga ko'chirdi",
+      "override ru/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Разработчики Биткоина предложили квантовую защиту сети",
+      "override uz/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Bitcoin dasturchilari kvant himoyasi rejasini taklif qildi",
+      "override en/news/2026-12-08-bitcoin-developers-propose-post-quantum-upgrade: Bitcoin Developers Propose Post-Quantum Security Upgrade"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "changes": [
+      "override uz/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC brokerlarga kriptovalyuta saqlashga ruxsat bermoqchi",
+      "override ru/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC предложила брокерам хранить криптоактивы клиентов",
+      "override en/news/2026-12-09-sec-proposes-crypto-custody-rules-for-brokers: SEC Proposes Customer Crypto Custody Rules for Brokers",
+      "override uz/news/2026-12-08-mayning-ozbekistonda-qoidalar: (title kept)",
+      "override ru/news/2026-12-08-mayning-ozbekistonda-qoidalar: (title kept)",
+      "override uz/news/2026-12-08-kripto-soliq-ozbekistonda: (title kept)"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 4,
+      "impressions": 50
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "changes": [
+      "override ru/news/2026-12-08-usdt-qanday-sotiladi-kartaga: (title kept)",
+      "override en/news/2026-12-08-usdt-qanday-sotiladi-kartaga: (title kept)",
+      "override en/news/2026-12-08-mayning-ozbekistonda-qoidalar: (title kept)",
+      "override ru/news/2026-12-08-kripto-soliq-ozbekistonda: (title kept)",
+      "override en/news/2026-12-08-kripto-soliq-ozbekistonda: (title kept)",
+      "override en/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance Moves $15B Bitcoin to New Cold Wallets",
+      "new guide 2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi for \"binance o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi"
+    ],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
+  },
+  {
+    "date": "2026-12-09",
+    "changes": [
+      "override ru/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears: Почему рухнул биткоин: страхи перед ИИ и квантами",
+      "override uz/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears: Bitkoin nega quladi: sun'iy intellekt va kvant xavfi",
+      "override en/news/2026-12-07-why-bitcoin-crashed-ai-quantum-encryption-fears: Why Bitcoin Crashed: AI and Quantum Encryption Fears",
+      "override ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation призвал забрать активы из Tornado Cash",
+      "override uz/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation: Tornado Cash'dan mablag'ni yeching",
+      "override en/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation Advises Withdrawing from Tornado Cash",
+      "new guide 2026-12-09-p2p-kripto-ozbekiston-qoidalari for \"p2p kripto o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-09-p2p-kripto-ozbekiston-qoidalari"
+    ],
+    "totals": {
+      "clicks": 4,
+      "impressions": 51
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "changes": [
+      "override uz/news/2026-12-09-p2p-kripto-ozbekiston-qoidalari: O'zbekistonda P2P kripto savdosi: qoidalar va xavflar",
+      "override ru/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat: OpenAI и Anthropic: ИИ не взломает шифрование криптовалют",
+      "override uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Qozog'iston 2027 yilda davlat obligatsiyalarini tokenlaydi",
+      "new guide 2026-12-10-kriptovalyuta-nima-oddiy-tilda for \"kriptovalyuta nima\""
+    ],
+    "articles": [
+      "2026-12-10-kriptovalyuta-nima-oddiy-tilda"
+    ],
+    "totals": {
+      "clicks": 7,
+      "impressions": 62
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "changes": [
+      "override ru/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator: В Казахстане хотят создать единый крипторегулятор",
+      "override uz/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator: Qozog'istonda yagona kripto regulyator taklif qilindi",
+      "override en/news/2026-12-11-kazakhstan-proposes-single-crypto-regulator: Kazakhstan Proposes Single Crypto Regulatory Agency",
+      "override ru/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda: Что такое криптовалюта: базовый гид для новичка",
+      "override uz/news/2026-12-10-kriptovalyuta-nima-oddiy-tilda: Kriptovalyuta nima: yangi boshlovchilar uchun qo'llanma",
+      "override ru/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Казахстан токенизирует гособлигации к 2027 году",
+      "new guide 2026-12-11-kripto-dokonlar-ozbekistonda-qoidalar for \"kripto do'kon o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-11-kripto-dokonlar-ozbekistonda-qoidalar"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    }
+  },
+  {
+    "date": "2026-12-11",
+    "changes": [
+      "override ru/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024: Биткоин упал ниже $42 000: причины и обвал рынка",
+      "override uz/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024: Bitkoin $42 000 dan pastga tushdi: sabablar va tahlil",
+      "override en/news/2026-12-05-bitcoin-crashes-below-42000-lowest-since-2024: Bitcoin Crashes Below $42,000: Market Drop Analysis",
+      "override ru/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift: АНБ США призвало ускорить переход на квантовую защиту",
+      "override uz/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift: AQSH milliy xavfsizlik agentligi kvant himoyasini so'radi",
+      "override ru/news/2026-11-25-where-usdt-cheaper-uzbekistan: Где дешевле купить USDT в Узбекистане: сравнение курсов",
+      "new guide 2026-12-11-ton-kriptovalyuta-ozbekistonda for \"ton narxi uzbekistonda\""
+    ],
+    "articles": [
+      "2026-12-11-ton-kriptovalyuta-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    }
+  },
+  {
+    "date": "2026-12-12",
+    "changes": [
+      "override ru/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained: В Ташкенте накрыли 3 колл-центра с оборотом $576 000",
+      "override uz/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained: Toshkentda 3 ta noqonuniy koll-markaz fosh etildi",
+      "override en/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained: Tashkent Raids 3 Call Centres in $576K Crypto Scam",
+      "override uz/news/2026-11-25-where-usdt-cheaper-uzbekistan: O'zbekistonda arzon USDT qayerda: kurslar tahlili",
+      "override en/news/2026-11-25-where-usdt-cheaper-uzbekistan: Cheapest USDT Rates in Uzbekistan: Exchange Review",
+      "override uz/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat: OpenAI va Anthropic: sun'iy intellekt xavf tug'dirmaydi",
+      "new guide 2026-12-12-o-zbekistonda-kriptovalyuta-saqlash-qoidalari for \"o zbekistonda kriptovalyuta saqlash mumkinmi\""
+    ],
+    "articles": [
+      "2026-12-12-o-zbekistonda-kriptovalyuta-saqlash-qoidalari"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    },
+    "pages": {
+      "uz/news/2026-11-22-tashkent-call-centres-576000-crypto-72-detained": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 10
+      }
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "changes": [
+      "override ru/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover: Жителя Джизака задержали за незаконный оборот крипты",
+      "override uz/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover: Jizzaxlik shaxs noqonuniy kripto aylanmasida ushlandi",
+      "override en/news/2026-11-15-jizzakh-resident-linked-to-illegal-crypto-turnover: Jizzakh Resident Detained for Illegal Crypto Trading",
+      "override ru/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its: Nakamoto задолжала бирже Kraken больше своего капитала",
+      "override uz/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its: Nakamoto kompaniyasi Kraken birjasidan katta qarz bo'ldi",
+      "override uz/news/2026-12-01-tashkent-detains-68-at-underground-call-centres: (title kept)",
+      "new guide 2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari for \"kripto birja o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 73
+    }
+  },
+  {
+    "date": "2026-12-14",
+    "changes": [
+      "override uz/news/2026-12-14-russian-firm-swapped-cash-for-usdt-moscow: A7 Moskvada 10,4 mlrd $ naqd pulni USDT-ga almashdi",
+      "override uz/news/2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari: O'zbekistonda litsenziyalangan kriptobirjalar",
+      "override en/news/2026-12-13-kripto-birja-ozbekistonda-litsenziya-qoidalari: Licensed Crypto Exchanges in Uzbekistan: Rules",
+      "override en/news/2026-12-06-openai-anthropic-say-encryption-flaws-no-immediate-threat: OpenAI and Anthropic: AI Poses No Risk to Crypto",
+      "override en/news/2026-12-03-nsa-urges-faster-post-quantum-encryption-shift: NSA Urges Shift to Post-Quantum Crypto Encryption",
+      "new guide 2026-12-14-kripto-litsenziya-ozbekiston-napp for \"kriptovalyuta litsenziya olish narxi\""
+    ],
+    "articles": [
+      "2026-12-14-kripto-litsenziya-ozbekiston-napp"
+    ],
+    "totals": {
+      "clicks": 9,
+      "impressions": 69
+    }
+  },
+  {
+    "date": "2026-12-15",
+    "changes": [
+      "override en/kurs: USDT to UZS & Bitcoin Price in Som Today",
+      "override uz/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august: Bitkoin $69 000 dan pastga tushdi: avgustdan beri minimum",
+      "override en/news/2026-11-14-bitcoin-firm-nakamoto-owes-kraken-more-than-its: Nakamoto Owes Kraken More Than Its Market Capital",
+      "override en/news/2026-12-01-tashkent-detains-68-at-underground-call-centres: (title kept)",
+      "override ru/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper: Twenty One Capital: прибыль в миллиард осталась на бумаге",
+      "override uz/news/2026-11-14-twenty-one-capital-billion-profit-mostly-on-paper: Twenty One Capital: milliardlik foyda qog'ozda qoldi",
+      "new guide 2026-12-15-o-zbekistonda-kriptovalyuta-savdosi for \"o'zbekistonda kriptovalyuta savdosi\""
+    ],
+    "articles": [
+      "2026-12-15-o-zbekistonda-kriptovalyuta-savdosi"
+    ],
+    "totals": {
+      "clicks": 10,
+      "impressions": 74
+    },
+    "pages": {
+      "en/kurs": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 1.5
+      }
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "changes": [
+      "override uz/news/2026-12-15-o-zbekistonda-kriptovalyuta-savdosi: (title kept)",
+      "override en/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august: Bitcoin Drops Below $69,000: Lowest Since August",
+      "override ru/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading: НАПП утвердило правила торговли ценными бумагами",
+      "override uz/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading: NAPP xorijiy aksiyalar savdosi qoidalarini belgiladi",
+      "override en/news/2026-11-13-napp-sets-rules-for-foreign-securities-trading: Uzbekistan Sets Rules for Foreign Securities Trading",
+      "override ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan: Штрафы и аресты за нелегальный P2P-обмен в Узбекистане",
+      "new guide 2026-12-16-usdt-kursi-somda for \"usdt kursi\""
+    ],
+    "articles": [
+      "2026-12-16-usdt-kursi-somda"
+    ],
+    "totals": {
+      "clicks": 14,
+      "impressions": 86
+    },
+    "pages": {
+      "en/news/2026-11-13-bitcoin-falls-below-69000-lowest-since-august": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 4.3
+      },
+      "ru/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 5.5
+      }
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "changes": [
+      "override uz/kurs/ton: TON narxi so'mda bugun va sotib olish: 1 TON kursi",
+      "override ru/kurs/bitcoin: Курс биткоина в сумах: сколько стоит 1 BTC сегодня",
+      "override en/about: Crypto Osh: Uzbekistan Crypto Community and Web3 Hub",
+      "override ru/news/2026-11-13-us-moves-to-seize-1-2-billion-binance: США требуют конфисковать у Binance $1,2 млрд",
+      "override uz/news/2026-11-13-us-moves-to-seize-1-2-billion-binance: AQSH Binance'dan 1,2 mlrd $ musodara qilmoqchi",
+      "override en/news/2026-11-13-us-moves-to-seize-1-2-billion-binance: US Moves to Seize $1.2B in Binance Crypto Assets",
+      "new guide 2026-12-17-kriptovalyuta-togrisidagi-qonun-ozbekiston for \"kriptovalyuta to'g'risidagi qonun\""
+    ],
+    "articles": [
+      "2026-12-17-kriptovalyuta-togrisidagi-qonun-ozbekiston"
+    ],
+    "totals": {
+      "clicks": 14,
+      "impressions": 91
+    },
+    "pages": {
+      "uz/kurs/ton": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 9
+      },
+      "en/about": {
+        "clicks": 0,
+        "impressions": 5,
+        "position": 5
+      }
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "changes": [
+      "override uz/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2: Bitkoin 63 000 $ dan pastga tushdi: 2 mlrd $ lik tugatish",
+      "override en/news/2026-11-15-bitcoin-drops-below-63000-as-liquidations-hit-2: Bitcoin Drops Below $63,000 as Liquidations Hit $2B",
+      "override ru/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches: Биржи Coinone и Unocoin сообщили об утечке данных",
+      "override uz/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches: Coinone va Unocoin birjalarida ma'lumotlar sizib chiqdi",
+      "override ru/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc: Трамп выдвинул кандидатов в регуляторы SEC и CFTC",
+      "override uz/news/2026-11-14-trump-names-democrats-and-republicans-to-sec-cftc: Tramp SEC va CFTC rahbarligiga nomzodlarni ko'rsatdi",
+      "new guide 2026-12-18-toshkentda-usdt-sotib-olish for \"toshkentda usdt sotib olish\""
+    ],
+    "articles": [
+      "2026-12-18-toshkentda-usdt-sotib-olish"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 108
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "changes": [
+      "override ru/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs: Bitcoin Core устранил три опасные уязвимости",
+      "override uz/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs: Bitcoin Core uchta xavfli zaiflikni bartaraf etdi",
+      "override en/news/2026-11-12-bitcoin-core-discloses-three-patched-security-bugs: Bitcoin Core Discloses Three Patched Security Bugs",
+      "override uz/news/2026-11-12-bitcoin-etfs-lose-1-44-billion-in-five: Bitcoin ETF'lari besh kunda 1,44 mlrd $ yo'qotdi",
+      "override ru/news/2026-11-12-msci-removes-strategy-from-its-usa-index: MSCI исключил MicroStrategy из американского индекса",
+      "override uz/news/2026-11-12-msci-removes-strategy-from-its-usa-index: MSCI MicroStrategy'ni AQSH indeksidan chiqardi"
+    ],
+    "articles": [],
+    "totals": {
+      "clicks": 17,
+      "impressions": 109
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "changes": [
+      "override ru/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati: Лицензированные криптомагазины Узбекистана: список",
+      "override uz/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati: (title kept)",
+      "override en/news/2026-12-18-litsenziyali-kripto-dokonlar-royxati: (title kept)",
+      "override uz/kurs/bitcoin: Bitcoin narxi so'mda bugun: 1 BTC kursi va kalkulyator",
+      "override uz/kurs/usdt: USDT narxi so'mda bugun: 1 USDT kursi va kalkulyator",
+      "override ru/kurs/usdt: Курс USDT в сумах сегодня: онлайн-калькулятор и цена",
+      "new guide 2026-12-19-kripto-karta-ozbekistonda for \"kripto karta o'zbekiston\""
+    ],
+    "articles": [
+      "2026-12-19-kripto-karta-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 109
+    },
+    "pages": {
+      "uz/kurs/bitcoin": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 83
+      },
+      "uz/kurs/usdt": {
+        "clicks": 0,
+        "impressions": 4,
+        "position": 20.8
+      }
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "changes": [
+      "override uz/news/2026-12-19-kripto-karta-ozbekistonda: Kripto karta O'zbekistonda: qonun va loyihalar",
+      "override uz/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Qozog'iston davlat obligatsiyalarini tokenlaydi",
+      "override en/news/2026-12-04-kazakhstan-to-sell-government-bonds-as-tokens-2027: Kazakhstan to Issue Government Bonds as Tokens",
+      "override ru/news/2026-12-07-ethereum-foundation-tornado-cash-users-withdraw-funds: Ethereum Foundation: вывод средств из Tornado Cash",
+      "override uz/news/2026-12-08-binance-moves-15-billion-bitcoin-to-new-addresses: Binance 15 mlrd $ bitcoinni yangi hamyonlarga ko'chirdi",
+      "override en/news/2026-11-15-coinone-and-unocoin-exchanges-report-data-breaches: Coinone and Unocoin Report User Data Breaches",
+      "new guide 2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish for \"o'zbekistonda kriptovalyuta sotib olish\""
+    ],
+    "articles": [
+      "2026-12-20-o-zbekistonda-kriptovalyuta-sotib-olish"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 110
+    }
+  },
+  {
+    "date": "2026-12-21",
+    "changes": [
+      "override en/news/2026-11-03-usdt-qanday-sotib-olinadi: How to Buy USDT in Uzbekistan Legally: Step-by-Step",
+      "override ru/news/2026-11-03-usdt-qanday-sotib-olinadi: Как купить USDT в Узбекистане законно: инструкция",
+      "override en/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan: Illegal P2P Crypto Trading in Uzbekistan: Penalties",
+      "override uz/business: O'zbekistonda kripto biznes va Web3 loyihalar",
+      "override en/kurs/usdt/1000: 1000 USDT to UZS: Convert Tether to Uzbek Som",
+      "new guide 2026-12-21-telegram-wallet-ozbekistonda-qonuniymi for \"telegram wallet o'zbekistonda qonuniymi\""
+    ],
+    "articles": [
+      "2026-12-21-telegram-wallet-ozbekistonda-qonuniymi"
+    ],
+    "totals": {
+      "clicks": 17,
+      "impressions": 113
+    },
+    "pages": {
+      "en/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 7
+      },
+      "ru/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 7
+      },
+      "en/news/2026-10-16-illegal-p2p-crypto-trading-uzbekistan": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 19.3
+      },
+      "uz/business": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 4
+      },
+      "en/kurs/usdt/1000": {
+        "clicks": 0,
+        "impressions": 2,
+        "position": 10.5
+      }
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "changes": [
+      "override uz/news/2026-11-03-usdt-qanday-sotib-olinadi: USDT sotib olish: O'zbekistonda qonuniy yo'riqnoma",
+      "override ru/kurs: Курс криптовалют в сумах: цены USDT и биткоина сегодня",
+      "override ru/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi: Работает ли Binance в Узбекистане: статус и риски",
+      "override uz/news/2026-12-09-binance-ozbekistonda-ishlaydimi-qonuniymi: Binance O'zbekistonda ishlaydimi: maqomi va xavflar",
+      "override uz/news/2026-12-20-napp-grants-crypto-exchange-license-to-t-firm: T-FIRM birjasiga NAPP litsenziya berdi",
+      "new guide 2026-12-22-napp-kriptovalyuta-ozbekiston for \"napp kriptovalyuta\""
+    ],
+    "articles": [
+      "2026-12-22-napp-kriptovalyuta-ozbekiston"
+    ],
+    "totals": {
+      "clicks": 19,
+      "impressions": 159
+    },
+    "pages": {
+      "uz/news/2026-11-03-usdt-qanday-sotib-olinadi": {
+        "clicks": 0,
+        "impressions": 4,
+        "position": 3.3
+      }
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "changes": [
+      "override uz/about: Crypto Osh: O'zbekiston kripto hamjamiyati",
+      "override ru/about: Crypto Osh: крипто-сообщество Узбекистана",
+      "override uz/people: O'zbekiston blokcheyn va kripto mutaxassislari",
+      "override en/news/2026-11-03-bitcoin-narxi-somda: Bitcoin Price in Uzbek Som: Calculation and Rates",
+      "new guide 2026-12-22-uznex-kriptobirjasi-ozbekistonda for \"uznex kriptobirjasi\""
+    ],
+    "articles": [
+      "2026-12-22-uznex-kriptobirjasi-ozbekistonda"
+    ],
+    "totals": {
+      "clicks": 19,
+      "impressions": 159
+    },
+    "pages": {
+      "uz/about": {
+        "clicks": 1,
+        "impressions": 11,
+        "position": 4.1
+      },
+      "ru/about": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 2
+      },
+      "uz/people": {
+        "clicks": 0,
+        "impressions": 3,
+        "position": 7.7
+      },
+      "en/news/2026-11-03-bitcoin-narxi-somda": {
+        "clicks": 0,
+        "impressions": 1,
+        "position": 4
+      }
+    }
+  }
+]
